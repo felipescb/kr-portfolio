@@ -1,0 +1,152 @@
+const copy = {
+  en: {
+    "meta.title": "Kleber Rodrigues — Beauty Artist",
+    "meta.description":
+      "Kleber Rodrigues is a beauty artist and creative director in Rio de Janeiro. Beauty. Identity. Art. Alkimista Beauté.",
+    "meta.og": "Beauty. Identity. Art. Selected work, Alkimista Beauté, and contact.",
+    "lang.label": "Language",
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "nav.sections": "Sections",
+    "nav.work": "The Work",
+    "nav.press": "Press",
+    "nav.contact": "Contact",
+    "role": "Beauty Artist",
+    "manifesto": "Beauty. Identity. Art.",
+    "scroll": "Selected work",
+    "work.index": "01 — The Work",
+    "work.title": "Selected work by Kleber Rodrigues.",
+    "plate.visage": "Visage",
+    "plate.atelier": "Atelier",
+    "plate.editorial": "Editorial",
+    "plate.backstage": "Backstage",
+    "plate.identity": "Identity",
+    "plate.published": "Published",
+    "plate.house": "The house",
+    "essay.index": "02 — Kleber Rodrigues",
+    "essay.title": "Beauty is Identity.",
+    "essay.p1":
+      "Beauty, for Kleber Rodrigues, is not a service. It is a way of seeing someone clearly — and bringing that person forward.",
+    "essay.p2":
+      "His practice moves between the chair and the page: visagism, hair, and creative direction, held to the same standard. The work is quiet, precise, and authored.",
+    "essay.p3": "Alkimista Beauté is the house built for that idea, in Rio de Janeiro.",
+    "house.index": "03 — Alkimista Beauté",
+    "house.title": "The house.",
+    "house.body":
+      "Alkimista Beauté is Kleber’s atelier in the former Mansão Poncio, Barra da Tijuca. A room looking onto the pool, made for transformation — technique stays in the background, and identity comes first.",
+    "press.index": "04 — Press / Editorial",
+    "press.title": "Published.",
+    "press.1": "Alkimista Beauté opens in Barra da Tijuca",
+    "press.2": "A new space in Rio de Janeiro",
+    "press.3": "Three decades of visagism",
+    "contact.index": "05 — Contact",
+    "contact.title": "Contact.",
+    "contact.lead": "Private appointments, editorials, and collaborations.",
+    "back": "Back to top",
+  },
+  pt: {
+    "meta.title": "Kleber Rodrigues — Artista de beleza",
+    "meta.description":
+      "Kleber Rodrigues é artista de beleza e diretor criativo no Rio de Janeiro. Beleza. Identidade. Arte. Alkimista Beauté.",
+    "meta.og": "Beleza. Identidade. Arte. Trabalhos selecionados, Alkimista Beauté e contato.",
+    "lang.label": "Idioma",
+    "skip": "Ir para o conteúdo",
+    "menu": "Menu",
+    "close": "Fechar",
+    "nav.sections": "Seções",
+    "nav.work": "O trabalho",
+    "nav.press": "Imprensa",
+    "nav.contact": "Contato",
+    "role": "Artista de beleza",
+    "manifesto": "Beleza. Identidade. Arte.",
+    "scroll": "Trabalhos selecionados",
+    "work.index": "01 — O trabalho",
+    "work.title": "Trabalhos selecionados de Kleber Rodrigues.",
+    "plate.visage": "Rosto",
+    "plate.atelier": "Ateliê",
+    "plate.editorial": "Editorial",
+    "plate.backstage": "Bastidores",
+    "plate.identity": "Identidade",
+    "plate.published": "Publicado",
+    "plate.house": "A casa",
+    "essay.index": "02 — Kleber Rodrigues",
+    "essay.title": "Beleza é identidade.",
+    "essay.p1":
+      "Beleza, para Kleber Rodrigues, não é um serviço. É um modo de ver alguém com clareza — e trazer essa pessoa à tona.",
+    "essay.p2":
+      "Sua prática transita entre a cadeira e a página: visagismo, cabelo e direção criativa, no mesmo rigor. O trabalho é silencioso, preciso e autoral.",
+    "essay.p3": "O Alkimista Beauté é a casa feita para essa ideia, no Rio de Janeiro.",
+    "house.index": "03 — Alkimista Beauté",
+    "house.title": "A casa.",
+    "house.body":
+      "O Alkimista Beauté é o ateliê de Kleber na antiga Mansão Poncio, na Barra da Tijuca. Uma sala com vista para a piscina, feita para a transformação — a técnica fica no fundo, e a identidade vem primeiro.",
+    "press.index": "04 — Imprensa / Editorial",
+    "press.title": "Publicações.",
+    "press.1": "O Alkimista Beauté abre na Barra da Tijuca",
+    "press.2": "Um novo espaço no Rio de Janeiro",
+    "press.3": "Três décadas de visagismo",
+    "contact.index": "05 — Contato",
+    "contact.title": "Contato.",
+    "contact.lead": "Atendimentos particulares, editoriais e colaborações.",
+    "back": "Voltar ao topo",
+  },
+};
+
+function readLang() {
+  const param = new URLSearchParams(location.search).get("lang");
+  if (param === "en" || param === "pt") return param;
+
+  try {
+    const stored = localStorage.getItem("kr-lang");
+    if (stored === "en" || stored === "pt") return stored;
+  } catch {
+    /* storage unavailable */
+  }
+
+  return navigator.language.toLowerCase().startsWith("pt") ? "pt" : "en";
+}
+
+function applyLang(lang) {
+  const strings = copy[lang];
+  document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const value = strings[el.dataset.i18n];
+    if (value != null) el.textContent = value;
+  });
+
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+    const value = strings[el.dataset.i18nAria];
+    if (value != null) el.setAttribute("aria-label", value);
+  });
+
+  document.title = strings["meta.title"];
+  document.querySelector('meta[name="description"]')?.setAttribute("content", strings["meta.description"]);
+  document.querySelector('meta[property="og:title"]')?.setAttribute("content", strings["meta.title"]);
+  document.querySelector('meta[property="og:description"]')?.setAttribute("content", strings["meta.og"]);
+
+  document.querySelectorAll("[data-set-lang]").forEach((button) => {
+    const active = button.dataset.setLang === lang;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+
+  try {
+    localStorage.setItem("kr-lang", lang);
+  } catch {
+    /* storage unavailable */
+  }
+
+  const url = new URL(location.href);
+  if (url.searchParams.get("lang") !== lang) {
+    url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url);
+  }
+}
+
+applyLang(readLang());
+
+document.querySelectorAll("[data-set-lang]").forEach((button) => {
+  button.addEventListener("click", () => applyLang(button.dataset.setLang));
+});
