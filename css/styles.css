@@ -265,10 +265,30 @@ body.is-menu-open .nav-panel {
   object-position: center 18%;
 }
 
+.hero > .media img.hero-wash {
+  display: none;
+}
+
 /* A portrait cannot fill a wide window without cutting the head.
-   Fit the whole frame there. Narrow screens stay full-bleed. */
+   Fit the whole frame there, with the same picture blurred behind it.
+   Narrow screens stay full-bleed. */
 @media (min-aspect-ratio: 1 / 1) {
-  .hero > .media img {
+  .hero > .media img.hero-wash {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    object-fit: cover;
+    object-position: center center;
+    filter: grayscale(1) blur(46px) brightness(0.38) contrast(1.08);
+    transform: scale(1.16);
+    -webkit-mask-image: radial-gradient(ellipse 62% 78% at center, #000 28%, transparent 74%);
+    mask-image: radial-gradient(ellipse 62% 78% at center, #000 28%, transparent 74%);
+  }
+
+  .hero > .media img.hero-plate {
+    position: relative;
+    z-index: 1;
     object-fit: contain;
     object-position: center center;
   }
@@ -278,7 +298,7 @@ body.is-menu-open .nav-panel {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
   background:
     linear-gradient(to top, rgba(12, 12, 12, 0.86) 0%, rgba(12, 12, 12, 0.08) 46%, rgba(12, 12, 12, 0.28) 100%);
 }
