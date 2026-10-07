@@ -20,7 +20,12 @@ Files in `images/` are monochrome light studies, stand-ins until Kleber’s pict
 | Plate | File | Suggested picture |
 | --- | --- | --- |
 | Opening | `images/hero.jpg` | Portrait, nearly full frame |
-| 01–06 | `images/01-visage.svg` … `06-published.svg` | Selected work, still to come |
+| 01 Visage | `images/work-01.jpg` | Close portrait |
+| 02 Editorial | `images/work-02.jpg` | Full-length look |
+| 03 Cut | `images/work-03.jpg` | Cut with bangs |
+| 04 Backstage | `images/work-04.jpg` | Kleber at work |
+| 05 Color | `images/work-05.jpg` | Daylight portrait |
+| 06 Identity | `images/work-06.jpg` | Short curls |
 | Kleber | `images/kleber.jpg` | Portrait beside the text |
 | The house | `images/house.jpg` | Alkimista Beauté, by the pool |
 | Atelier | `images/atelier.jpg` | The room |

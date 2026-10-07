@@ -401,8 +401,20 @@ body.is-menu-open .nav-panel {
   margin: 0;
 }
 
+.lookbook .media {
+  aspect-ratio: 2 / 3;
+}
+
+.lookbook .media img {
+  filter: none;
+}
+
+.lookbook .media::after {
+  display: none;
+}
+
 .shot--full .media {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 2 / 3;
 }
 
 .shot figcaption {
@@ -616,7 +628,7 @@ address {
 
 @media (min-width: 800px) {
   .shot--full .media {
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 2 / 3;
   }
 
   .shot-row {
