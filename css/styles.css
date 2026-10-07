@@ -265,6 +265,15 @@ body.is-menu-open .nav-panel {
   object-position: center 18%;
 }
 
+/* A portrait cannot fill a wide window without cutting the head.
+   Fit the whole frame there. Narrow screens stay full-bleed. */
+@media (min-aspect-ratio: 1 / 1) {
+  .hero > .media img {
+    object-fit: contain;
+    object-position: center center;
+  }
+}
+
 .hero-media::before {
   content: "";
   position: absolute;
@@ -407,6 +416,27 @@ body.is-menu-open .nav-panel {
 
 .lookbook .media img {
   filter: none;
+  object-fit: contain;
+}
+
+.lookbook .media {
+  background: var(--bg);
+}
+
+/* Keep a plate inside the window on a wide screen.
+   On a phone, 100% width is already shorter than the screen. */
+.shot--full {
+  width: min(100%, calc(90svh * 2 / 3));
+  margin-inline: auto;
+}
+
+.shot-row {
+  width: min(100%, calc(82svh * 2 / 3 * 2 / 1.15));
+  margin-inline: auto;
+}
+
+.lookbook .media.media--square {
+  aspect-ratio: 1 / 1;
 }
 
 .reel img {
