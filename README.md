@@ -17,7 +17,7 @@ The site is in English and Brazilian Portuguese. **EN / PT** in the header switc
 
 Selected work stays in color. The opening, the portrait of Kleber, and the house stay black and white.
 
-Some plates are a slow crossfade of one photoshoot, not a GIF. Hover pauses the cycle. With reduced motion, only the first frame shows.
+Some plates are a slow crossfade of one photoshoot, not a GIF. Numbered marks step through those frames. Hover pauses the cycle. With reduced motion, only the first frame shows until a mark is chosen.
 
 | Plate | Files | Picture |
 | --- | --- | --- |
