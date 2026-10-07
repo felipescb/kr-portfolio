@@ -36,3 +36,32 @@ function onScroll() {
 
 onScroll();
 document.addEventListener("scroll", onScroll, { passive: true });
+
+function startReels() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  document.querySelectorAll("[data-reel]").forEach((reel, reelIndex) => {
+    const frames = [...reel.querySelectorAll("img")];
+    if (frames.length < 2) return;
+
+    let index = 0;
+    let timer;
+
+    const step = () => {
+      frames[index].classList.remove("is-on");
+      index = (index + 1) % frames.length;
+      frames[index].classList.add("is-on");
+    };
+
+    const play = () => {
+      clearInterval(timer);
+      timer = setInterval(step, 3600);
+    };
+
+    reel.addEventListener("mouseenter", () => clearInterval(timer));
+    reel.addEventListener("mouseleave", play);
+    setTimeout(play, 800 + reelIndex * 900);
+  });
+}
+
+startReels();

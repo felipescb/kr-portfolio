@@ -13,24 +13,26 @@ The site is in English and Brazilian Portuguese. **EN / PT** in the header switc
 5. Press / Editorial
 6. Contact
 
-## Replace the photographs
+## Photographs
 
-Files in `images/` are monochrome light studies, stand-ins until Kleber’s pictures are in place. Swap a file and keep the same name, or change the `src` in `index.html`.
+Selected work stays in color. The opening, the portrait of Kleber, and the house stay black and white.
 
-| Plate | File | Suggested picture |
+Some plates are a slow crossfade of one photoshoot, not a GIF. Hover pauses the cycle. With reduced motion, only the first frame shows.
+
+| Plate | Files | Picture |
 | --- | --- | --- |
 | Opening | `images/hero.jpg` | Portrait, nearly full frame |
-| 01 Visage | `images/work-01.jpg` | Close portrait |
-| 02 Editorial | `images/work-02.jpg` | Full-length look |
-| 03 Cut | `images/work-03.jpg` | Cut with bangs |
+| 01 Visage | `images/gloss-1.jpg` … `gloss-4.jpg` | Copper beauty series, one shoot |
+| 02 Editorial | `images/work-01.jpg`, `work-02.jpg` | Blazer editorial, close then full length |
+| 03 Portrait | `images/platinum.jpg` | Platinum portrait |
 | 04 Backstage | `images/work-04.jpg` | Kleber at work |
-| 05 Color | `images/work-05.jpg` | Daylight portrait |
-| 06 Identity | `images/work-06.jpg` | Short curls |
+| 05 Process | `images/process.jpg` | Hair being finished |
+| 06 Wave | `images/wave.jpg` | Long waves |
+| 07 Identity | `images/identity-tight.jpg`, `work-06.jpg`, `identity-full.jpg` | Short curls, one shoot |
+| 08 Color | `images/work-05.jpg` | Daylight portrait |
 | Kleber | `images/kleber.jpg` | Portrait beside the text |
 | The house | `images/house.jpg` | Alkimista Beauté, by the pool |
 | Atelier | `images/atelier.jpg` | The room |
-
-Photographs are shown in black and white by the stylesheet (`filter: grayscale(1)` in `css/styles.css`).
 
 Use `.jpg` or `.webp`, and write a real `alt` when the image carries meaning the caption does not. Paths are relative, so the site works locally and on GitHub project pages.
 

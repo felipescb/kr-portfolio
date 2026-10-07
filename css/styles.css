@@ -409,6 +409,22 @@ body.is-menu-open .nav-panel {
   filter: none;
 }
 
+.reel img {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.reel img.is-on {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reel img {
+    transition: opacity 1.15s ease, transform 1.4s ease;
+  }
+}
+
 .lookbook .media::after {
   display: none;
 }
