@@ -19,14 +19,11 @@ Files in `images/` are monochrome light studies, stand-ins until Kleber’s pict
 
 | Plate | File | Suggested picture |
 | --- | --- | --- |
-| Opening | `images/hero.svg` | Portrait, nearly full frame |
-| 01 Visage | `images/01-visage.svg` | Hair, face, identity |
-| 02 Atelier | `images/02-atelier.svg` | The chair, the room |
-| 03 Editorial | `images/03-editorial.svg` | Fashion editorial |
-| 04 Backstage | `images/04-backstage.svg` | Behind the scenes |
-| 05 Identity | `images/05-identity.svg` | A person, seen clearly |
-| 06 Published | `images/06-published.svg` | Work in print |
-| The house | `images/house.svg` | Alkimista Beauté |
+| Opening | `images/hero.jpg` | Portrait, nearly full frame |
+| 01–06 | `images/01-visage.svg` … `06-published.svg` | Selected work, still to come |
+| Kleber | `images/kleber.jpg` | Portrait beside the text |
+| The house | `images/house.jpg` | Alkimista Beauté, by the pool |
+| Atelier | `images/atelier.jpg` | The room |
 
 Photographs are shown in black and white by the stylesheet (`filter: grayscale(1)` in `css/styles.css`).
 

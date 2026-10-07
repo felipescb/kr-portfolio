@@ -15,6 +15,10 @@ const copy = {
     "role": "Beauty Artist",
     "manifesto": "Beauty. Identity. Art.",
     "scroll": "Selected work",
+    "hero.alt": "Portrait of Kleber Rodrigues",
+    "kleber.alt": "Kleber Rodrigues",
+    "house.alt": "Kleber Rodrigues by the pool at Alkimista Beauté",
+    "atelier.alt": "The atelier at Alkimista Beauté",
     "work.index": "01 — The Work",
     "work.title": "Selected work by Kleber Rodrigues.",
     "plate.visage": "Visage",
@@ -61,6 +65,10 @@ const copy = {
     "role": "Artista de beleza",
     "manifesto": "Beleza. Identidade. Arte.",
     "scroll": "Trabalhos selecionados",
+    "hero.alt": "Retrato de Kleber Rodrigues",
+    "kleber.alt": "Kleber Rodrigues",
+    "house.alt": "Kleber Rodrigues à beira da piscina do Alkimista Beauté",
+    "atelier.alt": "O ateliê do Alkimista Beauté",
     "work.index": "01 — O trabalho",
     "work.title": "Trabalhos selecionados de Kleber Rodrigues.",
     "plate.visage": "Rosto",
@@ -119,6 +127,11 @@ function applyLang(lang) {
   document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
     const value = strings[el.dataset.i18nAria];
     if (value != null) el.setAttribute("aria-label", value);
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    const value = strings[el.dataset.i18nAlt];
+    if (value != null) el.setAttribute("alt", value);
   });
 
   document.title = strings["meta.title"];
