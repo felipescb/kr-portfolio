@@ -581,13 +581,13 @@ body.is-menu-open .nav-panel {
   margin-top: 1rem;
 }
 
-.house-grid {
-  display: grid;
+.house-shot .media {
+  aspect-ratio: 1024 / 682;
+  min-height: 0;
 }
 
-.house-shot .media {
-  aspect-ratio: 2 / 3;
-  min-height: 0;
+.house-shot .media::before {
+  display: none;
 }
 
 .house-shot img {
@@ -608,14 +608,15 @@ body.is-menu-open .nav-panel {
 }
 
 .house-copy {
-  padding: clamp(3rem, 8vh, 6rem) var(--pad);
+  padding: clamp(2.25rem, 6vh, 4rem) var(--pad) clamp(2.5rem, 7vh, 4.5rem);
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-end;
 }
 
 .house-copy h2 {
   font-style: italic;
+  max-width: 8em;
 }
 
 .house-copy p {
@@ -774,16 +775,23 @@ address {
     max-width: none;
   }
 
-  .house-grid {
-    grid-template-columns: 0.9fr 1.1fr;
-    align-items: center;
-    min-height: 0;
+  .house-shot .media::before {
+    display: block;
+    inset: 0;
+    height: auto;
+    background:
+      linear-gradient(to top, rgba(12, 12, 12, 0.9) 0%, rgba(12, 12, 12, 0.4) 42%, transparent 70%),
+      linear-gradient(to right, rgba(12, 12, 12, 0.55) 0%, transparent 62%);
   }
 
-  .house-shot .media {
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 2 / 3;
+  .house-shot .house-copy {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-width: 46rem;
+    padding: clamp(1.75rem, 4vh, 3rem) var(--pad) clamp(1.5rem, 4vh, 2.75rem);
   }
 
   .atelier-band .media {

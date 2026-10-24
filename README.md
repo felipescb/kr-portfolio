@@ -31,7 +31,7 @@ Some plates are a slow crossfade of one photoshoot, not a GIF. Numbered marks st
 | 07 Identity | `images/identity-tight.jpg`, `work-06.jpg`, `identity-full.jpg` | Short curls, one shoot |
 | 08 Color | `images/work-05.jpg` | Daylight portrait |
 | Kleber | `images/kleber.jpg` | Portrait beside the text |
-| The house | `images/house.jpg` | Alkimista Beauté, by the pool |
+| The house | `images/house.jpg` | The house and pool, wide frame |
 | Atelier | `images/atelier.jpg` | The room |
 
 Use `.jpg` or `.webp`, and write a real `alt` when the image carries meaning the caption does not. Paths are relative, so the site works locally and on GitHub project pages.
