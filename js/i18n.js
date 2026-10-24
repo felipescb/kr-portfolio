@@ -2,8 +2,8 @@ const copy = {
   en: {
     "meta.title": "Kleber Rodrigues — Beauty Artist",
     "meta.description":
-      "Kleber Rodrigues is a beauty artist and creative director in Rio de Janeiro. Beauty. Identity. Art. Alkimista Beauté.",
-    "meta.og": "Beauty. Identity. Art. Selected work, Alkimista Beauté, and contact.",
+      "Kleber Rodrigues is a beauty artist and creative director in Rio de Janeiro. Beauty is Identity. Alkimista Beauté.",
+    "meta.og": "Beauty is Identity. Selected work, Alkimista Beauté, and contact.",
     "lang.label": "Language",
     "skip": "Skip to content",
     "menu": "Menu",
@@ -13,7 +13,7 @@ const copy = {
     "nav.press": "Press",
     "nav.contact": "Contact",
     "role": "Beauty Artist",
-    "manifesto": "Beauty. Identity. Art.",
+    "manifesto": "Beauty is Identity.",
     "scroll": "Selected work",
     "hero.alt": "Portrait of Kleber Rodrigues",
     "kleber.alt": "Kleber Rodrigues",
@@ -71,8 +71,8 @@ const copy = {
   pt: {
     "meta.title": "Kleber Rodrigues — Artista de beleza",
     "meta.description":
-      "Kleber Rodrigues é artista de beleza e diretor criativo no Rio de Janeiro. Beleza. Identidade. Arte. Alkimista Beauté.",
-    "meta.og": "Beleza. Identidade. Arte. Trabalhos selecionados, Alkimista Beauté e contato.",
+      "Kleber Rodrigues é artista de beleza e diretor criativo no Rio de Janeiro. Beleza é identidade. Alkimista Beauté.",
+    "meta.og": "Beleza é identidade. Trabalhos selecionados, Alkimista Beauté e contato.",
     "lang.label": "Idioma",
     "skip": "Ir para o conteúdo",
     "menu": "Menu",
@@ -82,7 +82,7 @@ const copy = {
     "nav.press": "Imprensa",
     "nav.contact": "Contato",
     "role": "Artista de beleza",
-    "manifesto": "Beleza. Identidade. Arte.",
+    "manifesto": "Beleza é identidade.",
     "scroll": "Trabalhos selecionados",
     "hero.alt": "Retrato de Kleber Rodrigues",
     "kleber.alt": "Kleber Rodrigues",

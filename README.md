@@ -6,7 +6,7 @@ The site is in English and Brazilian Portuguese. **EN / PT** in the header switc
 
 ## Sections
 
-1. Opening — full-viewport portrait, name, “Beauty Artist”, the line *Beauty. Identity. Art.*, and Alkimista Beauté kept quiet
+1. Opening — full-viewport portrait, name, “Beauty Artist”, the line *Beauty is Identity.*, and Alkimista Beauté kept quiet
 2. The Work — selected plates
 3. Kleber Rodrigues — a short text, not a résumé
 4. Alkimista Beauté — the house in Barra da Tijuca
